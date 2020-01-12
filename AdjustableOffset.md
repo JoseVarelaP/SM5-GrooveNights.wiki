@@ -8,4 +8,4 @@ The bar goes as follows. The white diamond represents the currently selected off
 
 The selected offset will be stored temporarily and will only be applied when playing. Once the game is over (Either by backing out or finishing the rounds), the game will alert you that the offset has been restored to the arcade original.
 
-![Global Offset Bar](Offsetbar Reset.png)
+![Global Offset Reseting](Offsetbar Reset.png)
