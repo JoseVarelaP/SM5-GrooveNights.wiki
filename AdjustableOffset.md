@@ -1,4 +1,6 @@
-![Adjustable Offset Banner](AjustableOffsetHeader.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/JoseVarelaP/SM5-GrooveNights/AjustableOffsetHeader.png">
+</p>
 
 This adjustable offset bar allows you to temporarily set a global offset that will run throughout the entire session.
 
