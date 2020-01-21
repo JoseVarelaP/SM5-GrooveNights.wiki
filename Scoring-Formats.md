@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/JoseVarelaP/SM5-GrooveNights/ScoreFormatsHeader.png">
+</p>
 
 In Groovenights, you have a selection of 4 Scoring formats, that do NOT change the weights of the score. They only change the way it is presented.
 
