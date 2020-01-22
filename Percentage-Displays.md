@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/JoseVarelaP/SM5-GrooveNights/ScoreFormatsHeader.png">
-</p>
-
-In Groovenights, you have a selection of 4 Scoring formats, that do NOT change the weights of the score. They only change the way it is presented.
+In Groovenights, you have a selection of 4 Percentage Displays that do NOT change the weights of the score. They only change the way it is presented.
 
 ## Normal
 This is the standard ITG method. from 0 to 100.
